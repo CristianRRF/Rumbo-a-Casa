@@ -1,0 +1,8 @@
+# Nunca subir datos personales ni copias de seguridad
+*.json
+!manifest.webmanifest
+!package.json
+test-results/
+capturas/
+node_modules/
+.DS_Store

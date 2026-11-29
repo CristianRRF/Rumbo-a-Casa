@@ -1,0 +1,10 @@
+{
+  "name": "rumbo-a-casa",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "App personal de finanzas offline para iPhone (PWA).",
+  "scripts": {
+    "test": "node --test"
+  }
+}
